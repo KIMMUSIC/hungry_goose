@@ -1,0 +1,28 @@
+# Unity Project (source code - not needed for end users)
+Lime/
+
+# Build output (distributed via GitHub Releases)
+Build/
+
+# Release zip (uploaded to GitHub Releases)
+*.zip
+
+# Temp
+_temp_build/
+
+# MCP config
+.mcp.json
+
+# Video source
+*.mp4
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
